@@ -1,8 +1,5 @@
 import React, { useEffect, useState } from 'react';
 import {
-    ActivityIndicator,
-    FlatList,
-    StyleSheet,
     Text,
     View,
     Pressable,
@@ -80,7 +77,7 @@ export default function HomeScreen({ navigation, onPress }) {
                 <Text>Go to About (Click Here)</Text>
             </Pressable>
 
-            <Text>Please fill in the following values:</Text>
+            <Text>{"\n"}Please fill in the following values:</Text>
 
             <Text>Number of hours worked:</Text>
             <TextInput
@@ -108,7 +105,7 @@ export default function HomeScreen({ navigation, onPress }) {
                 onPress={calculatePay}
                 title="Calculate! (click here)"
                 color="#6699ff"
-                accessibilityLabel="Learn more about this purple button"
+                accessibilityLabel="Calculate Pay."
             />
             <Text>
 
@@ -133,19 +130,3 @@ export default function HomeScreen({ navigation, onPress }) {
     );
 
 }
-
-const styles = StyleSheet.create({
-    center: {
-        flex: 1,
-        alignItems: 'center',
-        justifyContent: 'center',
-        padding: 24,
-    },
-    message: {
-        marginTop: 12,
-    },
-    error: {
-        color: '#b00020',
-        textAlign: 'center',
-    },
-});
