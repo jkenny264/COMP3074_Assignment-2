@@ -56,7 +56,7 @@ export default function HomeScreen({ navigation, onPress }) {
 
 
         totalPay = pay + overtimePay
-        taxPay = pay * taxRate
+        taxPay = pay * taxRate/100
 
         setResultText("Output:");
         setPayText("Non-overtime pay: $" + pay.toFixed(2));
